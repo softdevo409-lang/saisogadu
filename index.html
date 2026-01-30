@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Sogadu - Heritage Hotel & Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(135deg, #2d3436 0%, #1a1a1a 100%);">
+        <div class="container-lg">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+                <i class="fas fa-utensils" style="color: #d4744e; font-size: 1.8rem;"></i>
+                <span style="color: #d4744e;">Sai Sogadu</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom fw-500" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom fw-500" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom fw-500" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom fw-500" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section py-md-5" style="background: linear-gradient(135deg, #d4744e 0%, #c25a3f 100%); color: #fff; min-height: 100vh; display: flex; align-items: center;">
+        <div class="container-lg text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 animate-fadeInDown">
+                    <h1 class="display-3 fw-bold mb-3" style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);">
+                        Sai Sogadu
+                    </h1>
+                    <p class="fs-4 mb-2">Heritage Hotel & Restaurant</p>
+                    <p class="fs-5 mb-5" style="opacity: 0.95;">Authentic Karnataka Cuisine with a Touch of Tradition</p>
+                    <a href="#menu" class="btn btn-lg btn-warning fw-bold">
+                        <i class="fas fa-utensils me-2"></i>Explore Our Menu
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5" style="background: #f8f9fa;">
+        <div class="container-lg">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3" style="color: #2d3436;">About Us</h2>
+                <div style="width: 80px; height: 4px; background: #d4744e; margin: 0 auto;"></div>
+            </div>
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8">
+                    <p class="fs-5" style="color: #555;">Welcome to <strong>Sai Sogadu</strong>, where tradition meets taste. We serve authentic Karnataka cuisine prepared with the finest ingredients and traditional cooking methods that have been passed down through generations.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm hover-card">
+                        <div class="card-body text-center">
+                            <i class="fas fa-clock fa-2x mb-3" style="color: #d4744e;"></i>
+                            <h5 class="card-title fw-bold">Operating Hours</h5>
+                            <p class="card-text text-muted">6:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm hover-card">
+                        <div class="card-body text-center">
+                            <i class="fas fa-leaf fa-2x mb-3" style="color: #d4744e;"></i>
+                            <h5 class="card-title fw-bold">Quality Ingredients</h5>
+                            <p class="card-text text-muted">100% Fresh & Organic</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm hover-card">
+                        <div class="card-body text-center">
+                            <i class="fas fa-handshake fa-2x mb-3" style="color: #d4744e;"></i>
+                            <h5 class="card-title fw-bold">Customer Service</h5>
+                            <p class="card-text text-muted">15-20 Min Preparation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm hover-card">
+                        <div class="card-body text-center">
+                            <i class="fas fa-star fa-2x mb-3" style="color: #d4744e;"></i>
+                            <h5 class="card-title fw-bold">Premium Quality</h5>
+                            <p class="card-text text-muted">Taste & Tradition</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-5">
+        <div class="container-lg">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3" style="color: #2d3436;">Our Menu</h2>
+                <div style="width: 80px; height: 4px; background: #d4744e; margin: 0 auto; margin-bottom: 20px;"></div>
+                <p class="text-muted fs-5">All prices are excluding tax</p>
+            </div>
+
+            <!-- Menu Filter -->
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-5">
+                <button class="btn btn-outline-danger filter-btn active" data-filter="all">All Items</button>
+                <button class="btn btn-outline-danger filter-btn" data-filter="breakfast">Breakfast</button>
+                <button class="btn btn-outline-danger filter-btn" data-filter="beverage">Beverages</button>
+                <button class="btn btn-outline-danger filter-btn" data-filter="special">Specials</button>
+                <button class="btn btn-outline-danger filter-btn" data-filter="dosa">Dosa</button>
+                <button class="btn btn-outline-danger filter-btn" data-filter="snacks">Snacks</button>
+                <button class="btn btn-outline-danger filter-btn" data-filter="desserts">Desserts</button>
+            </div>
+
+            <!-- Breakfast Menu -->
+            <div class="menu-category mb-5" data-category="breakfast">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-sun" style="color: #d4744e; margin-right: 10px;"></i>Breakfast (6 AM - 11 PM)
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Idly 2</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 60</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">1 Idly 1 Vada</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 80</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">2 Idly 1 Vada</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 110</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Rava Idly</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 60</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Lemon Rice</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 90</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Bisibele Bath</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 90</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hot Beverages Menu -->
+            <div class="menu-category mb-5" data-category="beverage">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-mug-hot" style="color: #d4744e; margin-right: 10px;"></i>Hot Beverages
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Coffee</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 30</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Tea</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 30</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Lemon Tea</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 30</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Badam Milk</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 50</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Water Bottle</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 20</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sogadu Special Serving -->
+            <div class="menu-category mb-5" data-category="special">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-star" style="color: #d4744e; margin-right: 10px;"></i>Sogadu Special Serving (10 AM - 10 PM)
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Sabudana Vade</h6>
+                                </div>
+                                <span class="badge bg-warning text-dark fs-5">₹ 80</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Tuppada Mutige</h6>
+                                </div>
+                                <span class="badge bg-warning text-dark fs-5">₹ 100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Rotti Oggarane</h6>
+                                </div>
+                                <span class="badge bg-warning text-dark fs-5">₹ 100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Sabudana Kichdi</h6>
+                                </div>
+                                <span class="badge bg-warning text-dark fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Jolada Vade</h6>
+                                </div>
+                                <span class="badge bg-warning text-dark fs-5">₹ 110</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Special Rice -->
+            <div class="menu-category mb-5" data-category="special">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-bowl-rice" style="color: #d4744e; margin-right: 10px;"></i>Special Rice (10 AM - 11 PM)
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Shavige Bath</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Avalakki Bath</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Coconut Rice</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ghee Pudi Rice</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Tomato Rice</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rotti Specials -->
+            <div class="menu-category mb-5" data-category="special">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-bread-slice" style="color: #d4744e; margin-right: 10px;"></i>Rotti Specials (10 AM - 10 PM)
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ragi Rotti</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Akki Rotti</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Rotti Pallya</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Chapati Pallya</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Meals -->
+            <div class="menu-category mb-5" data-category="special">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-plate-wheat" style="color: #d4744e; margin-right: 10px;"></i>Meals (12 PM - 3:30 PM / 7 PM - 10:30 PM)
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Chapati Meal</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 140</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Jolad Rotti Meal</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 140</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Puri Meal</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 140</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Mini Rice Meal</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Special Dosa -->
+            <div class="menu-category mb-5" data-category="dosa">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-pancakes" style="color: #d4744e; margin-right: 10px;"></i>Special Dosa
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ghee Plain Dosa</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 90</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ghee Masala Dosa</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ghee Masala Paddu</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 110</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Rava Dosa</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 110</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Rava Masala Dosa</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ghee Set Dosa</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 130</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ghee Onion Uttappam</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 150</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Rava Onion Masala Dosa</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 150</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item premium h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Sogadu Special Dosa</h6>
+                                    <small class="badge bg-light text-dark">Chef's Special</small>
+                                </div>
+                                <span class="badge bg-success fs-5">₹ 180</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Evening Snacks -->
+            <div class="menu-category mb-5" data-category="snacks">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-cookie" style="color: #d4744e; margin-right: 10px;"></i>Evening Snacks / Chats (4 PM - 11 PM)
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Mirchi Bhajji</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 70</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Special Girmit</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 75</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Mandakki Bhajji</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 80</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Samosa</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 40</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Vada Pav</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 60</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Pani Puri</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 80</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Sev Poori / Bhel Poori</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Aloo Tikki Chat / Samosa Chat</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120/100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Papadi Chat / Dahi Papadi</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Pav Bhaji</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 120</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Cheese/Paneer Pav Bhaji</h6>
+                                </div>
+                                <span class="badge bg-warning text-dark fs-5">₹ 150</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sweets & Desserts -->
+            <div class="menu-category mb-5" data-category="desserts">
+                <h3 class="fs-3 fw-bold mb-4" style="color: #2d3436; border-bottom: 3px solid #d4744e; padding-bottom: 15px; display: inline-block;">
+                    <i class="fas fa-cake-candles" style="color: #d4744e; margin-right: 10px;"></i>Sweets & Desserts
+                </h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ghee Shenga Holige (1 Pc)</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 30</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Elneer Payasa</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 60</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Shrikand Shot</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 80</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Elaneer Pudding</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 80</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Ghee Bele Holige (2 Pc)</h6>
+                                </div>
+                                <span class="badge bg-danger fs-5">₹ 80</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item premium h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Sogadu Special Gudbud</h6>
+                                    <small class="badge bg-light text-dark">House Special</small>
+                                </div>
+                                <span class="badge bg-success fs-5">₹ 175</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card menu-card border-0 shadow-sm special-item premium h-100">
+                            <div class="card-body d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="card-title fw-bold mb-0">Sogadu Special Titanic</h6>
+                                    <small class="badge bg-light text-dark">Must Try</small>
+                                </div>
+                                <span class="badge bg-success fs-5">₹ 225</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Note -->
+            <div class="alert alert-info border-0 shadow-sm mb-5">
+                <div class="d-flex align-items-center gap-3">
+                    <i class="fas fa-info-circle fa-2x" style="color: #d4744e;"></i>
+                    <div>
+                        <strong>Note:</strong> Prices are excluding tax. Food preparation takes 15-20 minutes.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+        <div class="container-lg">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3" style="color: #2d3436;">Get in Touch</h2>
+                <div style="width: 80px; height: 4px; background: #d4744e; margin: 0 auto;"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm hover-card text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-phone fa-2x mb-3" style="color: #d4744e;"></i>
+                            <h5 class="card-title fw-bold">Phone</h5>
+                            <p class="card-text text-muted">+91 XXXX XXXX XXX</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm hover-card text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-map-marker-alt fa-2x mb-3" style="color: #d4744e;"></i>
+                            <h5 class="card-title fw-bold">Location</h5>
+                            <p class="card-text text-muted">Sogadu, Karnataka, India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm hover-card text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-envelope fa-2x mb-3" style="color: #d4744e;"></i>
+                            <h5 class="card-title fw-bold">Email</h5>
+                            <p class="card-text text-muted">info@saisogadu.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm hover-card text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-clock fa-2x mb-3" style="color: #d4744e;"></i>
+                            <h5 class="card-title fw-bold">Hours</h5>
+                            <p class="card-text text-muted">6:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5" style="background: linear-gradient(135deg, #2d3436 0%, #1a1a1a 100%); color: #fff;">
+        <div class="container-lg">
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2026 Sai Sogadu - Heritage Hotel & Restaurant. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex justify-content-md-end gap-3">
+                        <a href="#" title="Facebook" class="text-white fs-5 hover-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram" class="text-white fs-5 hover-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter" class="text-white fs-5 hover-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="WhatsApp" class="text-white fs-5 hover-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

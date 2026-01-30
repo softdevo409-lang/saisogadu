@@ -1,0 +1,356 @@
+:root {
+    --primary-color: #d4744e;
+    --secondary-color: #2d3436;
+    --accent-color: #f39c12;
+    --light-bg: #f8f9fa;
+    --dark-text: #2d3436;
+    --border-color: #e1e8ed;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark-text);
+    overflow-x: hidden;
+}
+
+/* Navbar customization */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link-custom {
+    color: #fff !important;
+    transition: all 0.3s ease;
+    position: relative;
+    font-weight: 500;
+}
+
+.nav-link-custom:hover {
+    color: var(--primary-color) !important;
+}
+
+.nav-link-custom::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.nav-link-custom:hover::after {
+    width: 100%;
+}
+
+/* Hero Section Animations */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path d="M0,50 Q300,0 600,50 T1200,50 L1200,120 L0,120 Z" fill="rgba(255,255,255,0.1)"/></svg>') repeat-x;
+    background-size: 600px 120px;
+    animation: wave 10s linear infinite;
+    opacity: 0.3;
+}
+
+@keyframes wave {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(600px); }
+}
+
+.animate-fadeInDown {
+    animation: fadeInDown 0.8s ease;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Menu Cards */
+.menu-card {
+    border-left: 4px solid var(--primary-color) !important;
+    transition: all 0.3s ease !important;
+    height: 100%;
+    background: #fff;
+}
+
+.menu-card:hover {
+    box-shadow: 0 8px 25px rgba(212, 116, 78, 0.15) !important;
+    transform: translateY(-5px);
+    border-left-color: var(--accent-color) !important;
+}
+
+.menu-card.special-item {
+    background: linear-gradient(135deg, rgba(212, 116, 78, 0.08) 0%, rgba(243, 156, 18, 0.08) 100%);
+    border-left-color: var(--accent-color) !important;
+}
+
+.menu-card.special-item.premium {
+    background: linear-gradient(135deg, rgba(212, 116, 78, 0.15) 0%, rgba(243, 156, 18, 0.15) 100%);
+    border: 2px solid var(--primary-color);
+    border-left: 4px solid var(--primary-color) !important;
+    position: relative;
+}
+
+.menu-card.special-item.premium::before {
+    content: '★';
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.menu-card .badge {
+    min-width: 70px;
+}
+
+/* Hover card effect for info cards */
+.hover-card {
+    transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(212, 116, 78, 0.2) !important;
+}
+
+/* Filter buttons */
+.filter-btn {
+    font-weight: 600;
+    transition: all 0.3s ease;
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+}
+
+.filter-btn:hover {
+    background: var(--primary-color) !important;
+    color: #fff !important;
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 5px 15px rgba(212, 116, 78, 0.3);
+}
+
+.filter-btn.active {
+    background: var(--primary-color) !important;
+    color: #fff !important;
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 5px 15px rgba(212, 116, 78, 0.3);
+}
+
+/* Menu Category Headings */
+.menu-category {
+    animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.menu-category h3 {
+    position: relative;
+    display: inline-block;
+}
+
+/* Alert customization */
+.alert {
+    background: linear-gradient(135deg, rgba(212, 116, 78, 0.1) 0%, rgba(243, 156, 18, 0.1) 100%) !important;
+    border: 2px solid var(--primary-color) !important;
+    border-radius: 10px !important;
+}
+
+/* Footer links */
+.hover-link {
+    transition: all 0.3s ease;
+}
+
+.hover-link:hover {
+    color: var(--primary-color) !important;
+    transform: translateY(-3px);
+    text-decoration: none;
+}
+
+/* Badge customization */
+.badge {
+    font-weight: 600;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+}
+
+.badge.bg-danger {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #c25a3f 100%) !important;
+}
+
+.badge.bg-warning {
+    background: linear-gradient(135deg, var(--accent-color) 0%, #e67e22 100%) !important;
+}
+
+.badge.bg-success {
+    background: linear-gradient(135deg, #27ae60 0%, #229954 100%) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 70vh !important;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem !important;
+    }
+    
+    .menu-filters {
+        flex-wrap: wrap;
+    }
+    
+    .filter-btn {
+        font-size: 0.85rem;
+        padding: 8px 15px;
+    }
+    
+    .menu-card .card-body {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+    
+    .badge {
+        margin-top: 10px;
+        min-width: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        min-height: 60vh !important;
+    }
+    
+    .hero-section h1 {
+        font-size: 1.8rem !important;
+    }
+    
+    .display-4 {
+        font-size: 2rem !important;
+    }
+    
+    .menu-items {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Loading skeleton animation */
+.skeleton {
+    animation: skeleton-loading 1s linear infinite alternate;
+}
+
+@keyframes skeleton-loading {
+    0% { background-color: hsl(200, 20%, 80%); }
+    100% { background-color: hsl(200, 20%, 95%); }
+}
+
+/* Card transitions for menu */
+.card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Button enhancements */
+.btn-warning {
+    background: linear-gradient(135deg, var(--accent-color) 0%, #e67e22 100%) !important;
+    border: none;
+    font-weight: 600;
+    padding: 12px 40px;
+    box-shadow: 0 5px 15px rgba(243, 156, 18, 0.3);
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #e67e22 0%, #d35400 100%) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(243, 156, 18, 0.4);
+}
+
+/* Parallax effect for backgrounds */
+.hero-section {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Typography enhancements */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* Link decorations */
+a {
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+/* Section spacing */
+section {
+    position: relative;
+    z-index: 1;
+}
+
+/* Print styles */
+@media print {
+    .navbar, footer {
+        display: none;
+    }
+}
+
+/* Accessibility improvements */
+:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #c25a3f;
+}
